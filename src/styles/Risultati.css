@@ -1,0 +1,143 @@
+.risultati-page {
+  min-height: calc(100vh - 140px);
+  background-color: #f5f6f8;
+  padding: 3rem 0;
+}
+
+.risultati-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.risultati-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.risultati-header h1 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1a2e4a;
+  margin-bottom: 0.3rem;
+}
+
+.risultati-header p {
+  font-size: 14px;
+  color: #6b7a8d;
+}
+
+.btn-nuova-ricerca {
+  background: transparent;
+  border: 1.5px solid #1a2e4a;
+  color: #1a2e4a;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.btn-nuova-ricerca:hover {
+  background-color: #1a2e4a;
+  color: white;
+}
+
+.confronto-banner {
+  background-color: #1a2e4a;
+  color: white;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-confronta {
+  background-color: #E84B1A;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-confronta:hover {
+  background-color: #c73d14;
+}
+
+.risultati-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.risultati-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+}
+
+.nessun-risultato {
+  text-align: center;
+  padding: 5rem 2rem;
+  background: white;
+  border-radius: 16px;
+  border: 1.5px solid #e0e4eb;
+}
+
+.nessun-risultato span {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.nessun-risultato h2 {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1a2e4a;
+  margin-bottom: 0.5rem;
+}
+
+.nessun-risultato p {
+  font-size: 15px;
+  color: #6b7a8d;
+  margin-bottom: 2rem;
+}
+
+.btn-primary-outline {
+  background: transparent;
+  border: 2px solid #E84B1A;
+  color: #E84B1A;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-primary-outline:hover {
+  background-color: #E84B1A;
+  color: white;
+}
+
+.section-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #E84B1A;
+  display: block;
+  margin-bottom: 0.5rem;
+}

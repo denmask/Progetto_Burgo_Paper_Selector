@@ -1,0 +1,144 @@
+.card-prodotto {
+  background: white;
+  border-radius: 14px;
+  padding: 1.5rem;
+  border: 1.5px solid #e0e4eb;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card-prodotto:hover {
+  border-color: #E84B1A;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(232, 75, 26, 0.1);
+}
+
+.card-prodotto.in-confronto {
+  border-color: #1a2e4a;
+  background-color: #f0f4f8;
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.card-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 800;
+  color: white;
+  flex-shrink: 0;
+}
+
+.card-collezione {
+  font-size: 11px;
+  font-weight: 700;
+  color: #aab0bb;
+  letter-spacing: 0.05em;
+}
+
+.card-nome {
+  font-size: 16px;
+  font-weight: 800;
+  color: #1a2e4a;
+}
+
+.card-desc {
+  font-size: 13px;
+  color: #6b7a8d;
+  line-height: 1.5;
+  flex: 1;
+}
+
+.card-meta {
+  display: flex;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid #f0f2f5;
+  border-bottom: 1px solid #f0f2f5;
+  margin: 4px 0;
+}
+
+.card-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.meta-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #aab0bb;
+  letter-spacing: 0.05em;
+}
+
+.meta-valore {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1a2e4a;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4px;
+}
+
+.btn-scheda {
+  background: transparent;
+  border: none;
+  color: #E84B1A;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.btn-scheda:hover {
+  color: #c73d14;
+}
+
+.btn-card-confronto {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1.5px solid #e0e4eb;
+  background: white;
+  color: #6b7a8d;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.btn-card-confronto:hover:not(:disabled) {
+  border-color: #1a2e4a;
+  color: #1a2e4a;
+}
+
+.btn-card-confronto.active {
+  background-color: #1a2e4a;
+  border-color: #1a2e4a;
+  color: white;
+}
+
+.btn-card-confronto:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

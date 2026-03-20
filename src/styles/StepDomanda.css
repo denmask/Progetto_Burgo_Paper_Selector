@@ -1,0 +1,84 @@
+.step-domanda {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  border: 1.5px solid #e0e4eb;
+}
+
+.step-domanda-header {
+  margin-bottom: 1.8rem;
+}
+
+.step-domanda-header h2 {
+  font-size: 22px;
+  font-weight: 800;
+  color: #1a2e4a;
+  margin-bottom: 0.4rem;
+}
+
+.step-domanda-header p {
+  font-size: 14px;
+  color: #6b7a8d;
+}
+
+.step-opzioni {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.opzione-card {
+  position: relative;
+  background: white;
+  border: 1.5px solid #e0e4eb;
+  border-radius: 12px;
+  padding: 1.2rem;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.opzione-card:hover {
+  border-color: #E84B1A;
+  background-color: #fff5f2;
+}
+
+.opzione-card.selected {
+  border-color: #E84B1A;
+  background-color: #fff5f2;
+}
+
+.opzione-icona {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.opzione-label {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a2e4a;
+}
+
+.opzione-desc {
+  font-size: 12px;
+  color: #6b7a8d;
+}
+
+.opzione-check {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 24px;
+  height: 24px;
+  background-color: #E84B1A;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+}
