@@ -1,0 +1,62 @@
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 2px solid #E84B1A;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar-logo {
+  font-size: 22px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.logo-burgo {
+  color: #1a2e4a;
+}
+
+.logo-selector {
+  color: #E84B1A;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-link {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a2e4a;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #E84B1A;
+}
+
+.nav-link-cta {
+  background-color: #E84B1A;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.nav-link-cta:hover {
+  background-color: #c73d14;
+  color: white;
+}

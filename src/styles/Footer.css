@@ -1,0 +1,95 @@
+.footer {
+  background-color: #1a2e4a;
+  color: #ffffff;
+  padding: 3rem 0 0 0;
+  margin-top: 4rem;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem 2rem 2rem;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 2rem;
+}
+
+.footer-logo .logo-burgo {
+  font-size: 20px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.footer-logo .logo-selector {
+  font-size: 20px;
+  font-weight: 800;
+  color: #E84B1A;
+}
+
+.footer-logo p {
+  margin-top: 0.8rem;
+  font-size: 13px;
+  color: #8a9bb5;
+  line-height: 1.6;
+}
+
+.footer-links,
+.footer-contacts,
+.footer-cert {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer-links h4,
+.footer-contacts h4,
+.footer-cert h4 {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #E84B1A;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.footer-links a {
+  font-size: 14px;
+  color: #8a9bb5;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+.footer-contacts p {
+  font-size: 13px;
+  color: #8a9bb5;
+}
+
+.cert-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cert-badges span {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border: 1px solid #8a9bb5;
+  border-radius: 4px;
+  color: #8a9bb5;
+}
+
+.footer-bottom {
+  border-top: 1px solid #2d4a6e;
+  padding: 1.2rem 2rem;
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-size: 12px;
+  color: #8a9bb5;
+}

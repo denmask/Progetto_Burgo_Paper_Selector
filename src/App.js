@@ -1,24 +1,27 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { SelectorProvider } from './context/SelectorContext';
+import Navbar from './components/Navbar';
+import Footer from './components/Footer';
+import Home from './pages/Home';
+import Selector from './pages/Selector';
+import Risultati from './pages/Risultati';
+import SchedaProdotto from './pages/SchedaProdotto';
+import './styles/App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <SelectorProvider>
+      <BrowserRouter>
+        <Navbar />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/selector" element={<Selector />} />
+          <Route path="/risultati" element={<Risultati />} />
+          <Route path="/carta/:id" element={<SchedaProdotto />} />
+        </Routes>
+        <Footer />
+      </BrowserRouter>
+    </SelectorProvider>
   );
 }
 
