@@ -6,7 +6,7 @@ import Home from './pages/Home';
 import Selector from './pages/Selector';
 import Risultati from './pages/Risultati';
 import SchedaProdotto from './pages/SchedaProdotto';
-import './styles/App.css';
+import './App.css';
 
 function App() {
   return (
