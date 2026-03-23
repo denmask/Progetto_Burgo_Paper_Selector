@@ -227,7 +227,7 @@
   font-size: 14px;
   color: #1a2e4a;
   line-height: 1.7;
-  border-left: 4px solid #1a2e4a;
+  border-left: 4px solid #6b7a8d;
   font-style: italic;
 }
 
@@ -262,7 +262,7 @@
 .punteggio-barra-wrap {
   flex: 1;
   height: 8px;
-  background-color: #f0f2f5;
+  background-color: #e8ecf2;
   border-radius: 4px;
   overflow: hidden;
 }
@@ -283,10 +283,11 @@
 }
 
 .burgo-vantaggi {
-  background-color: #1a2e4a;
+  background-color: #e8ecf2;
   border-radius: 16px;
   padding: 2.5rem;
   margin-bottom: 3.5rem;
+  border: 2px solid #d0d8e4;
 }
 
 .burgo-vantaggi-header {
@@ -313,18 +314,18 @@
 .burgo-vantaggi-header h2 {
   font-size: 20px;
   font-weight: 800;
-  color: white;
+  color: #1a2e4a;
   margin: 0;
 }
 
 .burgo-vantaggi-header span {
   font-size: 13px;
-  color: #8a9bb5;
+  color: #6b7a8d;
 }
 
 .burgo-intro {
   font-size: 14px;
-  color: #8a9bb5;
+  color: #6b7a8d;
   line-height: 1.7;
   margin-bottom: 1.5rem;
 }
@@ -339,9 +340,10 @@
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  background-color: rgba(255,255,255,0.05);
+  background-color: white;
   border-radius: 10px;
   padding: 1rem;
+  border: 1px solid #d0d8e4;
 }
 
 .burgo-check {
@@ -353,7 +355,7 @@
 
 .burgo-vantaggio-item span:last-child {
   font-size: 13px;
-  color: #ffffff;
+  color: #1a2e4a;
   line-height: 1.5;
 }
 
@@ -500,7 +502,7 @@
   bottom: calc(100% + 6px);
   left: 50%;
   transform: translateX(-50%);
-  background-color: #1a2e4a;
+  background-color: #3a5070;
   color: white;
   font-size: 12px;
   padding: 6px 10px;
@@ -508,7 +510,7 @@
   white-space: nowrap;
   z-index: 10;
   pointer-events: none;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
 }
 
 .tabella-tooltip::after {
@@ -518,7 +520,7 @@
   left: 50%;
   transform: translateX(-50%);
   border: 5px solid transparent;
-  border-top-color: #1a2e4a;
+  border-top-color: #3a5070;
 }
 
 .tabella-legenda {

@@ -9,7 +9,7 @@ const competitor = [
     colore: '#E87722',
     logo: 'P',
     strumento: 'E-commerce B2B — Gruppo Lecta Italia',
-    descrizione: 'Polyedra è il principale distributore cartario italiano, braccio operativo del gruppo Lecta in Italia. Il sito è un e-commerce B2B con accesso riservato agli operatori professionali. Le categorie coprono Graphic Print, Office Paper, ELP Packaging e Visual Communication. La comunicazione è orientata all\'acquisto immediato, non alla scoperta o alla consulenza.',
+    descrizione: "Polyedra è il principale distributore cartario italiano, braccio operativo del gruppo Lecta in Italia. Il sito è un e-commerce B2B con accesso riservato agli operatori professionali. Le categorie coprono Graphic Print, Office Paper, ELP Packaging e Visual Communication. La comunicazione è orientata all'acquisto immediato, non alla scoperta o alla consulenza.",
     punteggi: [
       { label: 'Strumento di selezione', valore: 0 },
       { label: 'Esperienza utente', valore: 2 },
@@ -46,7 +46,7 @@ const competitor = [
     id: 2,
     nome: 'Lecta Distribution Group',
     url: 'https://lectadistribution.com/',
-    colore: '#1A3A6B',
+    colore: '#4A7AB5',
     logo: 'L',
     strumento: 'Sito corporate istituzionale — Holding europea',
     descrizione: 'Lecta Distribution Group è la holding europea che controlla Polyedra (Italia), Malmenayde (Francia), Torraspapel Distribución (Spagna) e Torraspapel Portugal. Il sito è un posizionamento corporate con forte enfasi su sostenibilità, dati chiave del gruppo e partnership con cartiere premium. Non è uno strumento operativo per il professionista.',
@@ -67,7 +67,7 @@ const competitor = [
       'Tono istituzionale e corporate, audience principale: investitori, partner, stampa di settore',
       'Messaggi chiave: solidità europea, sostenibilità, affidabilità del gruppo',
       'Numeri chiave comunicati con forza: 4 paesi, 15.000 clienti, +18.000 referenze, 350m€',
-      'Contenuti in inglese: meno accessibili per l\'operatore italiano quotidiano'
+      "Contenuti in inglese: meno accessibili per l'operatore italiano quotidiano"
     ],
     punti_forza: [
       'Brand europeo riconoscibile con presenza in 4 paesi e numeri significativi',
@@ -76,10 +76,10 @@ const competitor = [
       'Struttura corporate solida che trasmette affidabilità e solidità finanziaria al mercato'
     ],
     punti_deboli: [
-      'Sito istituzionale puro: non orientato al prodotto né all\'utente professionale operativo',
+      "Sito istituzionale puro: non orientato al prodotto né all'utente professionale operativo",
       'Nessuno strumento interattivo di selezione, filtro o configurazione carta',
       'Contenuti prevalentemente in inglese, meno fruibili dal mercato italiano',
-      'Rimanda alle filiali locali senza aggiungere valore digitale diretto all\'utente finale'
+      "Rimanda alle filiali locali senza aggiungere valore digitale diretto all'utente finale"
     ]
   }
 ];
@@ -92,11 +92,11 @@ const ispirazioni = [
     colore: '#E84B1A',
     logo: 'M',
     strumento: 'Universal Filter Platform (UFP)',
-    descrizione: 'Mondi propone il configuratore UFP — uno degli strumenti di selezione carta più strutturati del mercato. L\'utente filtra per applicazione, grammatura e formato e ottiene prodotti compatibili con schede tecniche complete. È uno dei benchmark di riferimento per chiarezza strutturale e completezza informativa.',
+    descrizione: "Mondi propone il configuratore UFP — uno degli strumenti di selezione carta più strutturati del mercato. L'utente filtra per applicazione, grammatura e formato e ottiene prodotti compatibili con schede tecniche complete. È uno dei benchmark di riferimento per chiarezza strutturale e completezza informativa.",
     ispirazionePerBurgo: [
       'La chiarezza dei filtri per applicazione ha ispirato le 4 domande guidate del nostro Selector',
       'Le schede prodotto complete con specifiche tecniche sono il modello per le nostre schede carta',
-      'L\'approccio "prima definisci l\'applicazione, poi il prodotto" è alla base della nostra logica di filtro'
+      "L'approccio \"prima definisci l'applicazione, poi il prodotto\" è alla base della nostra logica di filtro"
     ],
     stileVisivo: 'Interfaccia pulita con colori neutri e forte gerarchia tipografica. Priorità assoluta alla funzione rispetto all\'estetica. Layout grid standard con schede prodotto uniformi. Nessuna ambizione editoriale: massima chiarezza funzionale.',
     punti_forza: [
@@ -107,7 +107,7 @@ const ispirazioni = [
     ],
     punti_deboli: [
       'Approccio a catalogo filtrato, non a vera raccomandazione personalizzata guidata',
-      'Nessuna spiegazione del perché una carta è più adatta di un\'altra per il caso specifico',
+      "Nessuna spiegazione del perché una carta è più adatta di un'altra per il caso specifico",
       'Assenza totale di confronto affiancato tra prodotti selezionati con tabella dati',
       'Nessuna guida per chi non conosce già la terminologia tecnica del settore cartario'
     ]
@@ -116,12 +116,12 @@ const ispirazioni = [
     id: 2,
     nome: 'Fedrigoni',
     url: 'https://fedrigoni.com/',
-    colore: '#111111',
+    colore: '#5A6E8A',
     logo: 'F',
     strumento: 'Paper Selector + sito corporate editoriale',
     descrizione: 'Fedrigoni è il riferimento estetico assoluto del settore cartario: design editoriale fotografico, storytelling del brand potentissimo ("Eleviamo Design"), rivista Pulp, Top Award dal 2005, eventi creativi internazionali (Fedrigoni Creative Summit), podcast. Con 10 marchi e 25.000 referenze copre ogni segmento. Il cliente lo cita esplicitamente come modello visivo di riferimento.',
     ispirazionePerBurgo: [
-      'Il posizionamento "consulente creativo" più che semplice fornitore è il nostro stesso obiettivo',
+      "Il posizionamento \"consulente creativo\" più che semplice fornitore è il nostro stesso obiettivo",
       'La struttura in collezioni con identità visiva propria ha ispirato le nostre 9 collezioni con badge colorati',
       'L\'uso di badge colorati per collezione è stato adottato direttamente nel nostro Selector'
     ],
@@ -134,16 +134,16 @@ const ispirazioni = [
     ],
     punti_deboli: [
       'Navigazione complessa: chi non è già esperto del settore si perde facilmente',
-      'Nessun percorso guidato a domande per l\'utente professionale non specializzato',
+      "Nessun percorso guidato a domande per l'utente professionale non specializzato",
       'Orientato al lusso e alla comunicazione creativa, meno al professionista tecnico',
-      'Nessuna raccomandazione personalizzata basata sulle esigenze specifiche dell\'utente'
+      "Nessuna raccomandazione personalizzata basata sulle esigenze specifiche dell'utente"
     ]
   },
   {
     id: 3,
     nome: 'myCordenons',
     url: 'https://mycordenons.com/it/',
-    colore: '#1A3A6B',
+    colore: '#4A7AB5',
     logo: 'C',
     strumento: 'myPaper Selector — linee myAgile, myInstinct, myBespoke',
     descrizione: 'myCordenons è un riferimento per l\'identità visiva applicata alla carta: claim forte ("myPower. myPaper."), segmentazione in 3 linee con carattere proprio (myAgile per la tradizione, myInstinct per l\'innovazione, myBespoke per il su misura), fotografia di prodotto evocativa. Oltre 2.500 articoli, 62 brand, 40 campionari e sezione "Trova un rivenditore" che connette digitale e fisico.',
@@ -179,7 +179,7 @@ const tabellaRighe = [
 ];
 
 const colonneTabella = ['Burgo Selector', 'Polyedra', 'Lecta Group', 'Mondi UFP', 'Fedrigoni', 'myCordenons'];
-const coloriTabella = ['#E84B1A', '#E87722', '#1A3A6B', '#E84B1A', '#111111', '#1A3A6B'];
+const coloriTabella = ['#E84B1A', '#E87722', '#4A7AB5', '#E84B1A', '#5A6E8A', '#4A7AB5'];
 
 function PunteggioBarre({ punteggi }) {
   return (
@@ -345,6 +345,7 @@ function TabellaComparativa() {
         <span className="legenda-item"><span className="tabella-icona si">✓</span> Presente</span>
         <span className="legenda-item"><span className="tabella-icona parziale">◑</span> Parziale</span>
         <span className="legenda-item"><span className="tabella-icona no">✗</span> Assente</span>
+        <span className="legenda-note">Passa sopra ogni cella per i dettagli</span>
       </div>
     </div>
   );

@@ -1,8 +1,9 @@
 .footer {
-  background-color: #1a2e4a;
-  color: #ffffff;
+  background-color: #e8ecf2;
+  color: #1a2e4a;
   padding: 3rem 0 0 0;
   margin-top: 4rem;
+  border-top: 2px solid #d0d8e4;
 }
 
 .footer-container {
@@ -17,7 +18,7 @@
 .footer-logo .logo-burgo {
   font-size: 20px;
   font-weight: 800;
-  color: #ffffff;
+  color: #1a2e4a;
 }
 
 .footer-logo .logo-selector {
@@ -29,7 +30,7 @@
 .footer-logo p {
   margin-top: 0.8rem;
   font-size: 13px;
-  color: #8a9bb5;
+  color: #6b7a8d;
   line-height: 1.6;
 }
 
@@ -54,18 +55,18 @@
 
 .footer-links a {
   font-size: 14px;
-  color: #8a9bb5;
+  color: #6b7a8d;
   text-decoration: none;
   transition: color 0.2s;
 }
 
 .footer-links a:hover {
-  color: #ffffff;
+  color: #1a2e4a;
 }
 
 .footer-contacts p {
   font-size: 13px;
-  color: #8a9bb5;
+  color: #6b7a8d;
 }
 
 .cert-badges {
@@ -78,18 +79,19 @@
   font-size: 11px;
   font-weight: 700;
   padding: 4px 10px;
-  border: 1px solid #8a9bb5;
+  border: 1px solid #b0bcc8;
   border-radius: 4px;
-  color: #8a9bb5;
+  color: #6b7a8d;
 }
 
 .footer-bottom {
-  border-top: 1px solid #2d4a6e;
+  border-top: 1px solid #d0d8e4;
   padding: 1.2rem 2rem;
   text-align: center;
+  background-color: #dde3ec;
 }
 
 .footer-bottom p {
   font-size: 12px;
-  color: #8a9bb5;
+  color: #6b7a8d;
 }
