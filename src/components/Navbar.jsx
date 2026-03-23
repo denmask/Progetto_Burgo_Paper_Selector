@@ -11,7 +11,7 @@ function Navbar() {
         </Link>
         <div className="navbar-links">
           <Link to="/" className="nav-link">Home</Link>
-          <Link to="/competitor" className="nav-link">Analisi competitor</Link>
+          <Link to="/competitor" className="nav-link">Analisi di mercato</Link>
           <Link to="/selector" className="nav-link nav-link-cta">
             Trova la tua carta →
           </Link>
