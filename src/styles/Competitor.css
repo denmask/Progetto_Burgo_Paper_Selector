@@ -1,0 +1,232 @@
+.competitor-page {
+  min-height: calc(100vh - 140px);
+  background-color: #f5f6f8;
+  padding: 3rem 0;
+}
+
+.competitor-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.competitor-header {
+  margin-bottom: 3rem;
+}
+
+.competitor-header h1 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1a2e4a;
+  margin-bottom: 0.8rem;
+}
+
+.competitor-header p {
+  font-size: 15px;
+  color: #6b7a8d;
+  line-height: 1.7;
+  max-width: 700px;
+}
+
+.competitor-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.competitor-card {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  border: 1.5px solid #e0e4eb;
+}
+
+.comp-card-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.comp-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 800;
+  color: white;
+  flex-shrink: 0;
+}
+
+.comp-nome {
+  font-size: 20px;
+  font-weight: 800;
+  color: #1a2e4a;
+  margin: 0;
+}
+
+.comp-strumento {
+  font-size: 13px;
+  color: #6b7a8d;
+  font-weight: 600;
+}
+
+.comp-link {
+  margin-left: auto;
+  font-size: 13px;
+  font-weight: 700;
+  color: #E84B1A;
+  text-decoration: none;
+  border: 1.5px solid #E84B1A;
+  padding: 6px 14px;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+.comp-link:hover {
+  background-color: #E84B1A;
+  color: white;
+}
+
+.comp-descrizione {
+  font-size: 14px;
+  color: #6b7a8d;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #f0f2f5;
+}
+
+.comp-analisi {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.comp-colonna-titolo {
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.comp-colonna-titolo.positivo {
+  color: #2E7D32;
+}
+
+.comp-colonna-titolo.negativo {
+  color: #E84B1A;
+}
+
+.comp-colonna ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.comp-punto {
+  font-size: 13px;
+  line-height: 1.5;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.comp-punto.positivo {
+  background-color: #EAF3DE;
+  color: #2E7D32;
+}
+
+.comp-punto.negativo {
+  background-color: #fff5f2;
+  color: #E84B1A;
+}
+
+.burgo-vantaggi {
+  background-color: #1a2e4a;
+  border-radius: 16px;
+  padding: 2.5rem;
+}
+
+.burgo-vantaggi-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.burgo-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background-color: #E84B1A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 800;
+  color: white;
+  flex-shrink: 0;
+}
+
+.burgo-vantaggi-header h2 {
+  font-size: 20px;
+  font-weight: 800;
+  color: white;
+  margin: 0;
+}
+
+.burgo-vantaggi-header span {
+  font-size: 13px;
+  color: #8a9bb5;
+}
+
+.burgo-intro {
+  font-size: 14px;
+  color: #8a9bb5;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.burgo-vantaggi-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.burgo-vantaggio-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background-color: rgba(255,255,255,0.05);
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.burgo-check {
+  color: #E84B1A;
+  font-weight: 800;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.burgo-vantaggio-item span:last-child {
+  font-size: 13px;
+  color: #ffffff;
+  line-height: 1.5;
+}
+
+.section-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #E84B1A;
+  display: block;
+  margin-bottom: 0.5rem;
+}

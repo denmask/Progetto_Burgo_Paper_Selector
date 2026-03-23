@@ -1,7 +1,6 @@
 import { useNavigate } from 'react-router-dom';
 import { useSelectorContext } from '../context/SelectorContext';
-import CardProdotto from '../components/CardProdotto';
-import FiltriAvanzati from '../components/FiltriAvanzati';
+import RaccomandazioneCard from '../components/RaccomandazioneCard';
 import '../styles/Risultati.css';
 
 function Risultati() {
@@ -31,43 +30,78 @@ function Risultati() {
     );
   }
 
+  const cartaPrincipale = state.carteFiltrate[0];
+  const carteAlternative = state.carteFiltrate.slice(1, 4);
+
+  const motivazione = () => {
+    const r = state.risposte;
+    let testo = `Basandoci sulle tue risposte, la carta più adatta al tuo lavoro è <strong>${cartaPrincipale.nome}</strong>. `;
+    if (r.stampa) testo += `È ottimizzata per la stampa <strong>${r.stampa}</strong> `;
+    if (r.settore) testo += `nel settore <strong>${r.settore}</strong>. `;
+    if (r.eco && r.eco !== 'nessuna') testo += `Rispetta inoltre i requisiti ecologici che hai indicato, con certificazione <strong>${cartaPrincipale.certificazioni[0]}</strong>. `;
+    testo += `Con una grammatura di <strong>${cartaPrincipale.grammatura[0]} g/m²</strong>, offre il giusto equilibrio tra qualità e versatilità per le tue esigenze.`;
+    return testo;
+  };
+
   return (
     <div className="risultati-page">
       <div className="risultati-container">
 
         <div className="risultati-header">
           <div>
-            <span className="section-label">RISULTATI</span>
-            <h1>Carte consigliate per te</h1>
-            <p>{state.carteFiltrate.length} carte trovate in base alle tue risposte</p>
+            <span className="section-label">LA TUA RACCOMANDAZIONE</span>
+            <h1>Abbiamo trovato la carta giusta per te</h1>
+            <p>Basata sulle tue risposte, ecco la nostra raccomandazione personalizzata</p>
           </div>
           <button className="btn-nuova-ricerca" onClick={handleReset}>
             ← Nuova ricerca
           </button>
         </div>
 
-        {state.carteConfronto.length >= 2 && (
-          <div className="confronto-banner">
-            <span>
-              {state.carteConfronto.length} carte selezionate per il confronto
-            </span>
-            <button
-              className="btn-confronta"
-              onClick={() => navigate('/confronto')}
-            >
-              Confronta ora →
-            </button>
+        <div className="raccomandazione-principale">
+          <div className="raccomandazione-badge">
+            ⭐ SCELTA CONSIGLIATA
+          </div>
+          <RaccomandazioneCard carta={cartaPrincipale} principale={true} />
+          <div
+            className="motivazione-box"
+            dangerouslySetInnerHTML={{ __html: motivazione() }}
+          />
+        </div>
+
+        {carteAlternative.length > 0 && (
+          <div className="alternative-section">
+            <h2>Alternative valide</h2>
+            <p className="alternative-subtitle">
+              Altre carte che corrispondono alle tue esigenze
+            </p>
+            <div className="alternative-grid">
+              {carteAlternative.map(carta => (
+                <RaccomandazioneCard key={carta.id} carta={carta} principale={false} />
+              ))}
+            </div>
           </div>
         )}
 
-        <div className="risultati-layout">
-          <FiltriAvanzati />
-          <div className="risultati-grid">
-            {state.carteFiltrate.map(carta => (
-              <CardProdotto key={carta.id} carta={carta} />
-            ))}
+        {state.carteFiltrate.length >= 2 && (
+          <div className="confronto-cta">
+            <div className="confronto-cta-text">
+              <h3>Vuoi confrontare le carte?</h3>
+              <p>Metti a confronto la carta consigliata con le alternative in una tabella dettagliata</p>
+            </div>
+            <button
+              className="btn-confronta"
+              onClick={() => {
+                state.carteFiltrate.slice(0, 3).forEach(carta => {
+                  dispatch({ type: 'AGGIUNGI_CONFRONTO', carta });
+                });
+                navigate('/confronto');
+              }}
+            >
+              Confronta le carte →
+            </button>
           </div>
-        </div>
+        )}
 
       </div>
     </div>

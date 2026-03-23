@@ -5,7 +5,7 @@
 }
 
 .risultati-container {
-  max-width: 1200px;
+  max-width: 900px;
   margin: 0 auto;
   padding: 0 2rem;
 }
@@ -47,46 +47,94 @@
   color: white;
 }
 
-.confronto-banner {
-  background-color: #1a2e4a;
+.raccomandazione-principale {
+  margin-bottom: 3rem;
+}
+
+.raccomandazione-badge {
+  display: inline-block;
+  background-color: #E84B1A;
   color: white;
-  padding: 1rem 1.5rem;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 16px;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+  letter-spacing: 0.05em;
+}
+
+.motivazione-box {
+  background-color: #ffffff;
+  border: 1.5px solid #e0e4eb;
+  border-left: 4px solid #E84B1A;
   border-radius: 12px;
+  padding: 1.5rem;
+  margin-top: 1rem;
+  font-size: 15px;
+  color: #1a2e4a;
+  line-height: 1.7;
+}
+
+.alternative-section {
+  margin-bottom: 3rem;
+}
+
+.alternative-section h2 {
+  font-size: 22px;
+  font-weight: 800;
+  color: #1a2e4a;
+  margin-bottom: 0.3rem;
+}
+
+.alternative-subtitle {
+  font-size: 14px;
+  color: #6b7a8d;
+  margin-bottom: 1.5rem;
+}
+
+.alternative-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.confronto-cta {
+  background-color: #1a2e4a;
+  border-radius: 16px;
+  padding: 2rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 1.5rem;
+  gap: 2rem;
+}
+
+.confronto-cta-text h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 0.4rem;
+}
+
+.confronto-cta-text p {
   font-size: 14px;
-  font-weight: 600;
+  color: #8a9bb5;
 }
 
 .btn-confronta {
   background-color: #E84B1A;
   color: white;
-  padding: 8px 20px;
+  padding: 12px 24px;
   border-radius: 8px;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 700;
   border: none;
   cursor: pointer;
   transition: background-color 0.2s;
+  white-space: nowrap;
 }
 
 .btn-confronta:hover {
   background-color: #c73d14;
-}
-
-.risultati-layout {
-  display: grid;
-  grid-template-columns: 260px 1fr;
-  gap: 2rem;
-  align-items: start;
-}
-
-.risultati-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.2rem;
 }
 
 .nessun-risultato {

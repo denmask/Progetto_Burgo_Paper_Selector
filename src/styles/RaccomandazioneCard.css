@@ -1,0 +1,137 @@
+.racc-card {
+  background: white;
+  border-radius: 16px;
+  padding: 1.8rem;
+  border: 1.5px solid #e0e4eb;
+  transition: all 0.2s;
+}
+
+.racc-card.principale {
+  border: 2px solid #E84B1A;
+  box-shadow: 0 8px 32px rgba(232, 75, 26, 0.12);
+}
+
+.racc-card.alternativa {
+  border: 1.5px solid #e0e4eb;
+}
+
+.racc-card.alternativa:hover {
+  border-color: #E84B1A;
+  transform: translateY(-3px);
+}
+
+.racc-card-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+.racc-badge {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 800;
+  color: white;
+  flex-shrink: 0;
+}
+
+.racc-collezione {
+  font-size: 11px;
+  font-weight: 700;
+  color: #aab0bb;
+  letter-spacing: 0.05em;
+}
+
+.racc-nome {
+  font-size: 20px;
+  font-weight: 800;
+  color: #1a2e4a;
+  margin-bottom: 0.6rem;
+}
+
+.racc-card.alternativa .racc-nome {
+  font-size: 16px;
+}
+
+.racc-desc {
+  font-size: 14px;
+  color: #6b7a8d;
+  line-height: 1.6;
+  margin-bottom: 1.2rem;
+}
+
+.racc-meta {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem 0;
+  border-top: 1px solid #f0f2f5;
+  border-bottom: 1px solid #f0f2f5;
+  margin-bottom: 1rem;
+}
+
+.racc-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.racc-meta-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #aab0bb;
+  letter-spacing: 0.05em;
+}
+
+.racc-meta-valore {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a2e4a;
+}
+
+.racc-applicazioni {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 1.2rem;
+}
+
+.racc-tag {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background-color: #e8f0fb;
+  color: #185FA5;
+}
+
+.racc-btn {
+  width: 100%;
+  background: transparent;
+  border: 1.5px solid #E84B1A;
+  color: #E84B1A;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.racc-btn:hover {
+  background-color: #E84B1A;
+  color: white;
+}
+
+.racc-card.principale .racc-btn {
+  background-color: #E84B1A;
+  color: white;
+}
+
+.racc-card.principale .racc-btn:hover {
+  background-color: #c73d14;
+}

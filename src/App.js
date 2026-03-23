@@ -6,6 +6,8 @@ import Home from './pages/Home';
 import Selector from './pages/Selector';
 import Risultati from './pages/Risultati';
 import SchedaProdotto from './pages/SchedaProdotto';
+import Confronto from './pages/Confronto';
+import Competitor from './pages/Competitor';
 import './App.css';
 
 function App() {
@@ -18,6 +20,8 @@ function App() {
           <Route path="/selector" element={<Selector />} />
           <Route path="/risultati" element={<Risultati />} />
           <Route path="/carta/:id" element={<SchedaProdotto />} />
+          <Route path="/confronto" element={<Confronto />} />
+          <Route path="/competitor" element={<Competitor />} />
         </Routes>
         <Footer />
       </BrowserRouter>
